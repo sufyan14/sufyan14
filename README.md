@@ -1,88 +1,68 @@
-![github-header-image](https://user-images.githubusercontent.com/108999846/185427743-6f69cd27-d24e-40f4-8633-420f79ff1ba3.png)
+<img src="./banner.svg" alt="Muhammad Sufyan, Data Analyst" width="100%">
 
+<p align="center">
+  <a href="https://msufyan-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/msufyan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.kaggle.com/sufyan145"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
+  <a href="mailto:muhammadsufyan00ms@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-## <h1 align="center"> Hey, Myself <a href="https://www.linkedin.com/in/msufyan/">Muhammad Sufyan!</a> </h1>
+## About me
 
-  ## About me
-      
- • Computer Science graduate from DHA Suffa University.
+I'm a data analyst from Karachi with a Computer Science degree from DHA Suffa University. I clean messy data, find what matters in it, and turn it into dashboards, models and small AI tools that other people can use.
 
- • 1 year of Development Experience.
+I'm open to data analyst roles and to working together on data science and AI projects.
 
- • Currently transitioning to Data Analysis.
- 
- • I am looking to collaborate on Data Science/AI projects.
- 
- • Explore my work! <a href="https://msufyan-portfolio.vercel.app">My Portfolio</a>
-  
-## Languages and Tools
+## Featured project
 
-<div align="center">
-  
-# My Tech Stack
+### [AI Data Anomaly Detector](https://github.com/sufyan14/AI-Data-Anomaly-Detector)
 
-## 🚀 Development Tools
+Upload any CSV or Excel file. Statistics and machine learning find the unusual values, an AI agent explains them in plain English, and the report is sent by email. On the sample data it caught 24 of 27 planted anomalies.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) 
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) 
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white) 
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) 
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) 
+<a href="https://github.com/sufyan14/AI-Data-Anomaly-Detector"><img src="https://raw.githubusercontent.com/sufyan14/AI-Data-Anomaly-Detector/main/docs/screenshots/01_overview.png" alt="AI Data Anomaly Detector dashboard" width="100%"></a>
 
-## 📊 Data Tools
+## More projects
 
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white) 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) 
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) 
-![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white) 
+| Project | What it does | Built with |
+|---|---|---|
+| [Job Market Intelligence System](https://github.com/sufyan14/job-market-intelligence-system) | Finds in-demand skills, salary patterns and career paths in job postings | Python, NLP, K-Means, Power BI |
+| [Patient No-Show Prediction](https://github.com/sufyan14/Patient-No-Show-Prediction) | Predicts which patients are likely to miss their appointment | Python, scikit-learn |
+| [AI Expense Tracker](https://github.com/sufyan14/AI-Expense-Tracker) | Tracks spending with a local AI model | Streamlit, Ollama, SQLite |
+| [Weather Forecast Dashboard](https://github.com/sufyan14/Weather-Data-Analysis) | Analyses weather history and forecasts the next 30 days | Streamlit, Prophet |
+| [Global Unemployment Dashboard](https://github.com/sufyan14/Global-Unemployment-Rate-Dashboard) | Explores unemployment by country, gender and age | Power BI, Excel |
 
-## 🤖 AI Tools
+## Skills
 
-![GPT](https://img.shields.io/badge/ChatGPT-1E1E1E?style=for-the-badge&logo=openai&logoColor=white) 
-![Claude](https://img.shields.io/badge/Claude-1E1E1E?style=for-the-badge&logo=claude&logoColor=white) 
-![Gemini](https://img.shields.io/badge/Gemini-1E1E1E?style=for-the-badge&logo=google&logoColor=white) 
-![Bolt](https://img.shields.io/badge/Bolt-1E1E1E?style=for-the-badge&logo=bolt&logoColor=white) 
-![Cursor](https://img.shields.io/badge/Cursor-1E1E1E?style=for-the-badge&logo=cursor&logoColor=white) 
+**Data analysis**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
+**Dashboards**<br>
+![Power BI](https://img.shields.io/badge/Power_BI-B8860B?style=flat-square)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 
-</div>
+**Machine learning and AI**<br>
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![AI agents](https://img.shields.io/badge/AI_agents-7C3AED?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 
-## 💡 GitHub Stats
+**Web development**<br>
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-<!--START_SECTION:github_stats-->
-- 💻 Total Commits: 237
-- 🏷 Repositories Contributed: 30
-- 🔁 PRs Merged: 0
-- 📈 Contribution Score: 77/100
-### 🖥 Top Languages
-- Jupyter Notebook: 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜ 90%
-- JavaScript: ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ 3%
-- HTML      : ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ 2%
-- CSS       : ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ 2%
-- Python    : ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ 2%
-<!--END_SECTION:github_stats-->
+## Contributions
 
-### Contributions Chart
-
-![GitHub Contributions](https://ghchart.rshah.org/sufyan14)
-
-
-<h2 align="center">Connect with Me!</h2> 
-
-<div align="center">
-  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/msufyan/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadsufyan00ms@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sufyan14)
-
-</div>
-
-
-  
+<a href="https://github.com/sufyan14"><img src="https://ghchart.rshah.org/0891B2/sufyan14" alt="GitHub contributions chart" width="100%"></a>
